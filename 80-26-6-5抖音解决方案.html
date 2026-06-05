@@ -15,16 +15,23 @@
             height: 280px;
             background-color: pink;
             margin: 20px auto;
-            border: 1px solid #ccc;
+            /* 修改盒子边框粗细 */
+            border: 5px solid #ccc;
             display: flex;
             flex-wrap: wrap;
             justify-content: space-around;
             align-items: center;
+            /* 增加圆角和阴影 */
+            border-radius: 6%;
+            /* box-shadow: 4px rgba(0, 0, 0, 0.1); */
         }
         .smallbox{
             width: 200px;
             height: 80px;
            background-color: aqua;
+           border: 2px solid #ccc;
+           border-radius: 6%;
+           color: gray;
         }
         /* div.smallbox:nth-child(1){
             margin-top: 20px;
@@ -34,7 +41,7 @@
         } */
          .maxbox .smallbox .text{
             font-size: 12px;
-            color: #333;
+            /* color: #333; */
          }
 
     </style>
